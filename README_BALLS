@@ -1,0 +1,19 @@
+Title: Balls and their admires
+
+This program creates a window using the Raylib graphics library and simulates a set of moving balls, each one "admiring" (following) another randomly chosen ball.
+
+Each frame:
+- Every ball updates its velocity toward the position of the ball it follows.
+- The position is updated according to the velocity.
+- Balls wrap around the screen edges.
+- All balls are drawn on screen.
+
+This creates an organic, swarm-like movement of circles chasing each other.
+
+How it is made:
+
+- Randomized colors, positions, and velocities for each ball.
+- Continuous animation with wrap-around world boundaries.
+- Each ball follows another randomly chosen ball (no ball follows itself).
+- Configurable simulation parameters (number of balls, velocity, radius, etc.).
+- Smooth animation with configurable FPS.
